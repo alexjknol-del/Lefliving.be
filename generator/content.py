@@ -3,6 +3,38 @@
 
 ARTICLES = [
     {
+        "slug": "wandplanken-en-spiegel-ophangen-in-een-betegelde-muur",
+        "title": "Wandplanken en een spiegel ophangen in een betegelde muur",
+        "excerpt": "Een plank of spiegel in de badkamer of keuken hangt vaak op tegels. Met de juiste boor en een paar voorzorgen blijft de tegel heel en hangt alles stevig.",
+        "date_display": "1 december 2026",
+        "date_iso": "2026-12-01",
+        "icon": "🪞",
+        "meta_description": "Wandplanken en een spiegel ophangen in een betegelde muur: de juiste boor, boren zonder dat de tegel barst en de keuze van plug en schroef.",
+        "body": """
+<p>In de badkamer, het toilet of de keuken hangt bijna alles op tegels: een spiegel, een wandplank voor de verzorgingsproducten, een handdoekrek. Tegels zijn hard en glad, en een gebarsten tegel vervangen is een klus op zich. Met een goede voorbereiding is boren in tegels echter geen kunst.</p>
+
+<h2>De plek bepalen</h2>
+<p>Kies waar mogelijk een plek in de voeg. Een voeg is zachter dan de tegel en een gat daarin valt later nauwelijks op. Lukt dat niet, boor dan minstens twee centimeter van de rand van de tegel, want vlak bij de rand barst een tegel het snelst. Controleer vooraf met een leidingzoeker of er geen water- of elektriciteitsleiding achter de muur loopt, zeker onder en boven een wastafel.</p>
+
+<h2>De juiste boor</h2>
+<p>Een gewone steenboor glijdt weg op het glazuur en drukt de tegel eerder kapot dan dat hij boort. Een tegelboor met een geslepen hardmetalen punt snijdt wel netjes door de harde toplaag. Voor porselein of zeer harde wandtegels is een diamantboor de betere keuze. Een overzicht van boren die hiervoor bedoeld zijn, staat op <a href="https://www.boorkopen.be/tegelboor/" target="_blank" rel="noopener">https://www.boorkopen.be/tegelboor/</a>.</p>
+
+<h2>Boren zonder dat de tegel barst</h2>
+<ul>
+  <li>Plak een stukje schilderstape op de plek van het gat. Zo blijft de punt op zijn plaats en kan je het merkteken er gewoon op zetten.</li>
+  <li>Zet de klopfunctie van de boormachine uit. Slagwerk is de belangrijkste oorzaak van gebarsten tegels.</li>
+  <li>Begin op een laag toerental en voer de druk pas op als de punt door het glazuur is.</li>
+  <li>Is de tegel doorboord, wissel dan zo nodig naar een gewone steenboor voor de muur erachter.</li>
+</ul>
+
+<h2>Plug en schroef</h2>
+<p>De plug moet tot achter de tegel in de muur zitten, anders drukt de schroef de tegel van binnenuit stuk. Een iets langere plug, die volledig in de steen verdwijnt, voorkomt dat. Voor een zware spiegel of een plank waar veel op komt te staan, zijn twee bevestigingspunten met een universele plug meestal voldoende. Bij een holle wand achter de tegels is een hollewandplug nodig.</p>
+
+<h2>Afwerking</h2>
+<p>Een druppel sanitairkit in het gat voordat de plug erin gaat, houdt vocht buiten. Dat is vooral in de douchehoek een kleine moeite die de muur op termijn droog houdt.</p>
+""",
+    },
+    {
         "slug": "minimalistisch-wonen-met-karakter",
         "title": "Minimalistisch wonen met karakter: de juiste meubels kiezen",
         "excerpt": "Minder stukken, betere materialen en dichte opbergruimte: zo blijft een minimalistisch interieur rustig én warm.",
