@@ -441,6 +441,11 @@ PARTNERS = [
         "url": "https://dekeukenbouwer.be/keukeneiland/",
         "omschrijving": "De Keukenbouwer ontwerpt en bouwt keukens op maat, met showrooms in België.",
     },
+    {
+        "naam": "Beste vrienden test",
+        "url": "https://howwelldoyoureallyknow.com/nl/hoe-goed-ken-je-mij/",
+        "omschrijving": "Howwelldoyoureallyknow biedt online quizzen waarmee vrienden testen hoe goed ze elkaar kennen.",
+    },
 ]
 
 FAQ_ITEMS = [
