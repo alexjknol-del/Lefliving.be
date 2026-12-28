@@ -444,7 +444,7 @@ PARTNERS = [
     {
         "naam": "Beste vrienden test",
         "url": "https://howwelldoyoureallyknow.com/nl/hoe-goed-ken-je-mij/",
-        "omschrijving": "Howwelldoyoureallyknow biedt online quizzen waarmee vrienden testen hoe goed ze elkaar kennen.",
+        "omschrijving": "Howwelldoyoureallyknow biedt online quizzen waarmee vrienden testen hoe goed ze elkaar kennen.", }, { "naam": "Bouwartikel.nl", "url": "https://www.bouwartikel.nl/", "omschrijving": "Bouwartikel verkoopt traponderdelen zoals trapspijlen en antislipstrips.",
     },
 ]
 
