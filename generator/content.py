@@ -446,6 +446,41 @@ PARTNERS = [
         "url": "https://howwelldoyoureallyknow.com/nl/hoe-goed-ken-je-mij/",
         "omschrijving": "Howwelldoyoureallyknow biedt online quizzen waarmee vrienden testen hoe goed ze elkaar kennen.", }, { "naam": "Bouwartikel.nl", "url": "https://www.bouwartikel.nl/", "omschrijving": "Bouwartikel verkoopt traponderdelen zoals trapspijlen en antislipstrips.",
     },
+    {
+        "naam": "Buikspek kopen",
+        "url": "https://beefensteak.nl/bbq-vlees/buikspek/",
+        "omschrijving": "Beef & Steak verkoopt vlees online, van steaks tot vlees voor de barbecue.",
+    },
+    {
+        "naam": "Hoekbank kopen",
+        "url": "https://deruijtermeubel.nl/banken/hoekbanken/",
+        "omschrijving": "De Ruijtermeubel is een meubelshowroom in Cruquius met banken, fauteuils en tafels.",
+    },
+    {
+        "naam": "Suhr elektrische gitaren",
+        "url": "https://www.gooise-gitaren.nl/contents/nl/d2056125302_Elektrische-gitaren-van-Suhr.html",
+        "omschrijving": "Gooise Gitaren verkoopt gitaren, waaronder de elektrische gitaren van Suhr.",
+    },
+    {
+        "naam": "Stukadoor Lelystad",
+        "url": "https://www.kayastukadoors.nl/stukadoor/lelystad",
+        "omschrijving": "Kaya Stukadoors voert stukadoorswerk uit, onder meer in Almere en Lelystad.",
+    },
+    {
+        "naam": "Linkbuilding bedrijf",
+        "url": "https://rankingmasters.nl/linkbuilding/uitbesteden/",
+        "omschrijving": "Ranking Masters verzorgt zoekmachineoptimalisatie en linkbuilding voor bedrijven.",
+    },
+    {
+        "naam": "Googelaar Nederland",
+        "url": "https://www.richmagic.nl/",
+        "omschrijving": "Rich Magic verzorgt goochelshows voor feesten en bedrijfsevenementen.",
+    },
+    {
+        "naam": "Slaapbank online kopen",
+        "url": "https://slaapbanken.nl/slaapbanken/",
+        "omschrijving": "Easy Living is specialist in slaapbanken en opklapbedden, met een showroom in Amsterdam.",
+    },
 ]
 
 FAQ_ITEMS = [
